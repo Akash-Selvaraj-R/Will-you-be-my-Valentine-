@@ -58,4 +58,3 @@ This project consists of a simple webpage with a "Yes" and "No" button. When the
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
-
